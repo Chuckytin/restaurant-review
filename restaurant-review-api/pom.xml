@@ -10,7 +10,7 @@
 	</parent>
 	<groupId>com.example</groupId>
 	<artifactId>restaurant-review-api</artifactId>
-	<version>0.1.0</version>
+	<version>0.2.0</version>
 	<name>Restaurant Review API</name>
 	<description>A Restaurant Review Platform</description>
 	<url/>
